@@ -10,7 +10,6 @@ The disruption does not stop at the border: countries more exposed to geopolitic
 
 This project was developed with Tina Doumit, Selve Rajayogan, and Víctor Ruiz Pérez, under the supervision of Fernando Broner and Manuel García-Santana.
 
-🔗 Project and paper: [repository link]
+🔗 Project and paper: https://github.com/alexayos/geopolitical-green-tech-supply-chains
 
 #InternationalTrade #GreenTransition #SupplyChains #Geopolitics #Economics #DataAnalysis
-
